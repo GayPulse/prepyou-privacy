@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutzerklärung – PrEPyou</title>
+<meta name="description" content="Datenschutzerklärung der PrEPyou App. Alle Daten bleiben lokal auf dem Gerät.">
+<style>
+  :root {
+    --bg: #0F172A;
+    --surface: #1E293B;
+    --text: #E2E8F0;
+    --muted: #94A3B8;
+    --accent: #B0D3F8;
+    --accent-strong: #3F7FD9;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    border-bottom: 1px solid var(--surface);
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    color: var(--accent);
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+  }
+  h2 {
+    font-size: 20px;
+    color: var(--accent);
+    margin: 36px 0 12px;
+  }
+  p {
+    margin: 0 0 14px;
+  }
+  ul {
+    padding-left: 22px;
+    margin: 0 0 14px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  strong {
+    color: var(--text);
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(176, 211, 248, 0.3);
+  }
+  a:hover {
+    border-bottom-color: var(--accent);
+  }
+  .callout {
+    background: var(--surface);
+    border-left: 3px solid var(--accent-strong);
+    padding: 14px 18px;
+    border-radius: 6px;
+    margin: 18px 0;
+    font-size: 15px;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--surface);
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Datenschutzerklärung</h1>
+    <p class="subtitle">PrEPyou – Sexual Health Tracker · Stand: April 2026</p>
+  </header>
+
+  <h2>Grundsatz</h2>
+  <p>PrEPyou speichert <strong>alle Daten ausschließlich lokal auf deinem Gerät</strong>. Es werden keine persönlichen Daten an Server übertragen, gespeichert oder analysiert.</p>
+
+  <div class="callout">
+    Kein Account, keine Registrierung, keine Cloud. Was in der App passiert, bleibt auf deinem Smartphone.
+  </div>
+
+  <h2>Welche Daten werden gespeichert?</h2>
+  <p>Die App speichert folgende Daten im lokalen App-Speicher (AsyncStorage) deines Geräts:</p>
+  <ul>
+    <li><strong>Pillen-Log</strong>: Daten und Zeiten der PrEP-Einnahme</li>
+    <li><strong>STI-Tests</strong>: Eingetragene Testtermine und -typen</li>
+    <li><strong>Risk-Log</strong>: Anonyme Einträge (kein Name, keine Person – nur Datum, Schutzstatus und optionale Notiz)</li>
+    <li><strong>Einstellungen</strong>: PrEP-Modus, Erinnerungszeiten, Test-Intervall</li>
+  </ul>
+
+  <h2>Was wird NICHT gesammelt?</h2>
+  <ul>
+    <li>Keine Nutzungsstatistiken oder Analytics</li>
+    <li>Keine Absturzberichte (kein Sentry, kein Firebase)</li>
+    <li>Keine Werbedaten</li>
+    <li>Keine Standortdaten (auch wenn die Standort-Funktion für Praxis-Suche genutzt wird, verlässt der Standort das Gerät nicht)</li>
+    <li>Keine Kontakte oder Identifizierung von Personen</li>
+    <li>Kein Account, keine Registrierung</li>
+  </ul>
+
+  <h2>Benachrichtigungen</h2>
+  <p>Lokale Push-Benachrichtigungen werden ausschließlich durch das Betriebssystem auf deinem Gerät verarbeitet. Die Daten verlassen das Gerät nicht.</p>
+
+  <h2>Anonymer Share-Link</h2>
+  <p>Der QR-/Share-Link enthält ausschließlich das Datum des letzten STI-Tests. Es werden kein Name, keine Kontaktdaten und keine weiteren Informationen übertragen. Der Link funktioniert als Deep Link in die App.</p>
+
+  <h2>Datenlöschung</h2>
+  <p>Alle Daten können jederzeit unter <strong>Einstellungen → Alle Daten löschen</strong> dauerhaft entfernt werden. Eine Deinstallation der App entfernt ebenfalls alle gespeicherten Daten.</p>
+
+  <h2>Medizinischer Hinweis</h2>
+  <p>PrEPyou ist <strong>kein Medizinprodukt</strong> und ersetzt keine ärztliche Beratung. Alle Erinnerungen und Hinweise in der App dienen ausschließlich der Orientierung.</p>
+
+  <h2>Kontakt</h2>
+  <p>Bei Fragen zur Datenschutzerklärung: <a href="mailto:gaypulse@posteo.com">gaypulse@posteo.com</a></p>
+
+  <footer>
+    © 2026 GayPulse · PrEPyou
+  </footer>
+</main>
+</body>
+</html>
